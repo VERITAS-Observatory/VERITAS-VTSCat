@@ -8,7 +8,7 @@
 # - {name: flux, unit: m-2 s-1, datatype: float64}
 # - {name: significance, datatype: float32}
 # - {name: index, datatype: float32, description: spectral index assumed for UL calculation}
-# - {name: R, unit: d, datatype: float32, description: intrinsic source radius assumed}
+# - {name: R, unit: deg, datatype: float32, description: intrinsic source radius assumed}
 # meta: !!omap
 # - data_type: lc
 # - source_id: 100186
