@@ -15,7 +15,7 @@
 # - {name: eflux_ul_2, unit: erg cm-2 s-1, datatype: float64, description: soft-source analysis}
 # meta: !!omap
 # - data_type: sed
-# - reference_id: 2018ApJ...861..134A
+# - reference_id: 2011ApJ...743...62A
 # - file_id: 1
 # - telescope: veritas
 # - UL_CONF: 0.99
