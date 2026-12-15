@@ -7,8 +7,8 @@
 # - {name: flux_err, unit: cm-2 s-1, datatype: float64}
 # meta: !!omap
 # - data_type: lc
-# - source_id: 11
-# - reference_id: 2009ApJ...693L.104A
+# - source_id: 55
+# - reference_id: 2009ApJ...695.1370A
 # - data_source:
 #   - digitizer
 # - file_id: 1

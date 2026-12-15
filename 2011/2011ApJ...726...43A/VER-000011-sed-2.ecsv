@@ -11,7 +11,7 @@
 # - {reference_id: 2011ApJ...726...43A}
 # - {file_id: 2}
 # - {telescope: veritas}
-# - mjd: {max: 54734.0, max: 54749.0}
+# - mjd: {min: 54734.0, max: 54749.0}
 # - {comments: data labeled darkrun in the
 #    paper.}
 e_ref dnde dnde_errn dnde_errp
