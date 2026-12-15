@@ -4,8 +4,8 @@
 # - {name: e_min, unit: TeV, datatype: float32}
 # - {name: e_max, unit: TeV, datatype: float32}
 # - {name: type, datatype: string}
-# - {name: sigma, unit: d, datatype: float32}
-# - {name: sigma_err, unit: d, datatype: float32}
+# - {name: sigma, unit: deg, datatype: float32}
+# - {name: sigma_err, unit: deg, datatype: float32}
 # meta: !!omap
 # - data_type: table
 # - reference_id: 2014ApJ...783...16A

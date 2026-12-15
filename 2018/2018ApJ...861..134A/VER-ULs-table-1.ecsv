@@ -2,8 +2,8 @@
 # ---
 # datatype:
 # - {name: source_name, datatype: string}
-# - {name: gal_long, unit: d, datatype: float64}
-# - {name: gal_lat, unit: d, datatype: float64}
+# - {name: gal_long, unit: deg, datatype: float64}
+# - {name: gal_lat, unit: deg, datatype: float64}
 # - {name: source_class, datatype: string}
 # - {name: live_time, unit: min, datatype: float64}
 # - {name: p_non, datatype: int64, description: point-like}

@@ -4,8 +4,8 @@
 # - {name: source_name, datatype: string}
 # - {name: t_delay, unit: min, datatype: float64, description: Time between the GRB trigger time and the beginning of VERITAS GRB observation}
 # - {name: live_time, unit: min, datatype: float64}
-# - {name: el_min, unit: d, datatype: float64, description: min elevation}
-# - {name: el_max, unit: d, datatype: float64, description: max elevation}
+# - {name: el_min, unit: deg, datatype: float64, description: min elevation}
+# - {name: el_max, unit: deg, datatype: float64, description: max elevation}
 # - {name: e_min_1, unit: GeV, datatype: float64, description: standard-source analysis}
 # - {name: significance_1, datatype: float32, description: standard-source analysis}
 # - {name: eflux_ul_1, unit: erg cm-2 s-1, datatype: float64, description: standard-source analysis}
