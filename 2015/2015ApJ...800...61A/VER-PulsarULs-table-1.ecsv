@@ -2,7 +2,7 @@
 # ---
 # datatype:
 # - {name: phase_gate, datatype: string}
-# - {name: e_min, unit: TeV, datatype: float64}
+# - {name: e_min, unit: GeV, datatype: float64}
 # - {name: flux_ul, unit: cm-2 s-1, datatype: float64}
 # meta: !!omap
 # - reference_id: 2015ApJ...800...61A
