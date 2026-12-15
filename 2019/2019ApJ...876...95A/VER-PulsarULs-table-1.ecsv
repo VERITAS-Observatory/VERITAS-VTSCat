@@ -6,7 +6,7 @@
 # - {name: cut_type, datatype: string}
 # - {name: significance, datatype: float32}
 # - {name: H_statistics, datatype: float32}
-# - {name: e_min, unit: TeV, datatype: float64}
+# - {name: e_min, unit: GeV, datatype: float64}
 # - {name: H_test_ul, datatype: float64, unit: 1e-9 m-2 s-1}
 # - {name: flux_ul, unit: 1e-9 m-2 s-1, datatype: float64}
 # meta: !!omap

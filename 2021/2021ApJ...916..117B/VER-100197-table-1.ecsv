@@ -3,7 +3,7 @@
 # datatype:
 # - {name: cut_type, datatype: string}
 # - {name: theta, unit: deg, datatype: float32}
-# - {name: e_min, unit: TeV, datatype: float32}
+# - {name: e_min, unit: GeV, datatype: float32}
 # - {name: significance, datatype: float32}
 # - {name: flux_ul, unit: 1e-13 cm-2 s-1, datatype: float32}
 # meta: !!omap
