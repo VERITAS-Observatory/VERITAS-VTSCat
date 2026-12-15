@@ -10,16 +10,16 @@
 # - {name: p_noff, datatype: int64, description: point-like}
 # - {name: p_alpha, datatype: float32, description: point-like}
 # - {name: p_significance, datatype: float32, description: point-like}
-# - {name: p_e_min, unit: TeV, datatype: float64, description: point-like}
-# - {name: p_flux_ul, unit: 1e-9 m-2 s-1, datatype: float64, description: point-like}
-# - {name: p_diff_flux_ul, unit: TeV-1 m-2 s-1, datatype: float64, description: point-like}
+# - {name: p_e_min, unit: GeV, datatype: float64, description: point-like}
+# - {name: p_flux_ul, unit: cm-2 s-1, datatype: float64, description: point-like}
+# - {name: p_diff_flux_ul, unit: GeV-1 cm-2 s-1, datatype: float64, description: point-like}
 # - {name: e_non, datatype: int64, description: extended-like}
 # - {name: e_noff, datatype: int64, description: extended-like}
 # - {name: e_alpha, datatype: float32, description: extended-like}
 # - {name: e_significance, datatype: float32, description: extended-like}
-# - {name: e_e_min, unit: TeV, datatype: float64, description: extended-like}
-# - {name: e_flux_ul, unit: 1e-9 m-2 s-1, datatype: float64, description: extended-like}
-# - {name: e_diff_flux_ul, unit: TeV-1 m-2 s-1, datatype: float64, description: extended-like}
+# - {name: e_e_min, unit: GeV, datatype: float64, description: extended-like}
+# - {name: e_flux_ul, unit: cm-2 s-1, datatype: float64, description: extended-like}
+# - {name: e_diff_flux_ul, unit: GeV-1 cm-2 s-1, datatype: float64, description: extended-like}
 # meta: !!omap
 # - data_type: sed
 # - reference_id: 2018ApJ...861..134A
@@ -29,7 +29,7 @@
 # - comments: |
 #     Table 1
 #     VERITAS upper limits (point-like)
-source_name gal_long gal_lat source_class live_time p_non p_noff p_alpha p_significance p_e_min p_flux_ul p_diff_flux_ul e_n_on e_n_off e_alpha e_significance e_e_min e_flux_ul e_diff_flux_ul
+source_name gal_long gal_lat source_class live_time p_non p_noff p_alpha p_significance p_e_min p_flux_ul p_diff_flux_ul e_non e_noff e_alpha e_significance e_e_min e_flux_ul e_diff_flux_ul
 2HWC~J1953+294   65.85   1.07   U   109   4   50   0.027   1.8   790   3.16E-12   3.37E-15   10   98   0.073   0.8   790   2.6E-12   2.78E-15
 2HWC~J2006+341   71.32   1.16   U   513   12   214   0.038   0.9   500   9.7E-13   5.16E-16   67   392   0.117   1.6   500   1.98E-12   1.06E-15
 2HWC~J2024+417*   79.75   2.21   U   2428   69   1503   0.042   0.8   600   3.65E-13   2.57E-16   280   1945   0.137   1.9   600   6.66E-13   4.68E-16
