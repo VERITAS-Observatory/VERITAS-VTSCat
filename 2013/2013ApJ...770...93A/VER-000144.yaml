@@ -10,7 +10,7 @@ data:
 
 flux:
   flux: {val: 5.2e-12, err: 0.8e-12, err_sys: 1.4e-12, unit: cm-2 s-1}
-  e_min: {val: 0.320, unit: GeV}
+  e_min: {val: 0.320, unit: TeV}
 
 pos:
   ra: {val: 20h20m04s, err: 0.03d, err_sys: 0.018d}
