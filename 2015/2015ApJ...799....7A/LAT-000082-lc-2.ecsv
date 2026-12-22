@@ -1,7 +1,7 @@
 # %ECSV 0.9
 # ---
 # datatype:
-# - {name: e_min, unit: TeV, datatype: float64}
+# - {name: e_min, unit: GeV, datatype: float64}
 # - {name: time, unit: MJD, datatype: float64}
 # - {name: flux, unit: cm-2 s-1, datatype: float64}
 # - {name: flux_err, unit: cm-2 s-1, datatype: float64}
@@ -14,9 +14,9 @@
 #   - digitizer
 # - reference_id: 2015ApJ...799....7A
 # - UL_CONF: 0.95
-# - telescope: veritas
+# - telescope: lat
 # - comments: |
-#       Figure 3
+#       Figure 3 (upper panel)
 e_min time flux flux_err flux_ul
 0.2   55321.458  7.0000e-8  2.66e-08 nan
 0.2   55323.407  nan nan 5.666e-8

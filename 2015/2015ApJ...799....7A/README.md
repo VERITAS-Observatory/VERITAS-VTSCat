@@ -11,7 +11,7 @@ Aliu, E. et al. (The VERITAS Collaboration), The Astrophysical Journal, 799, 7 (
 
 - observation data: [VER-000082-1.yaml](VER-000082-1.yaml)  [VER-000082-2.yaml](VER-000082-2.yaml)  [VER-000082-3.yaml](VER-000082-3.yaml)  [VER-000082-4.yaml](VER-000082-4.yaml)
 - spectral data: [VER-000082-sed-1.ecsv](VER-000082-sed-1.ecsv)
-- light-curve data: [VER-000082-lc-1.ecsv](VER-000082-lc-1.ecsv)  [VER-000082-lc-2.ecsv](VER-000082-lc-2.ecsv)  [VER-000082-lc-3.ecsv](VER-000082-lc-3.ecsv)  [VER-000082-lc-4.ecsv](VER-000082-lc-4.ecsv)
+- light-curve data: [VER-000082-lc-1.ecsv](VER-000082-lc-1.ecsv)  [LAT-000082-lc-2.ecsv](LAT-000082-lc-2.ecsv)  [LAT-000082-lc-3.ecsv](LAT-000082-lc-3.ecsv)  [LAT-000082-lc-4.ecsv](LAT-000082-lc-4.ecsv)
 - observation data and fit results: [VER-000082-1.yaml](VER-000082-1.yaml)  [VER-000082-2.yaml](VER-000082-2.yaml)  [VER-000082-3.yaml](VER-000082-3.yaml)  [VER-000082-4.yaml](VER-000082-4.yaml)
 
 
