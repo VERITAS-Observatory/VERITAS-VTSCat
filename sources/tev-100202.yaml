@@ -7,7 +7,7 @@ veritas_name:
 where: egal
 pos:
   simbad_id: bc
-  ra: 39.6
-  dec: 25.7
+  ra: 25.7
+  dec: 39.6
 reference_id:
   - 2017A&A...607A.115I
