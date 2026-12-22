@@ -10,7 +10,7 @@ data:
   non: 151
   noff: 501
   alpha: 0.0909
-  significance: 3.2
+  significance: 10.3
 
 spec:
   erange: {min: 0.3162, max: 3.9811, unit: TeV}
