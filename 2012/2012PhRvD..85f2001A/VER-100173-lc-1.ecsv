@@ -13,7 +13,7 @@
 # - file_id: 1
 # - reference_id: 2012PhRvD..85f2001A
 # - telescope: veritas
-# - UL_CONF: 0.99
+# - UL_CONF: 0.95
 # - comments: |
 #       upper limits derived assuming a power law with
 #       the given spectral index; using Rolke et al 2005

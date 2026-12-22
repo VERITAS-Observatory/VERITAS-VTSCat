@@ -27,6 +27,5 @@ spec:
           index2: {val: 2.86, err: 0.11}
           e_ref2: {val: 1.76, unit: TeV}
   erange: {min: 0.199, max: 12.58, unit: TeV}
-  mjd: {min: 58057, max: 58110}
-  comment: |-
-    "True MJD interval: [58057,58074] and [58080,58110]; PL_binary (Fig 3 left bottom; blue curve);"
+  mjd: {min: 57928, max: 58056}
+  comment: "PLEC_binary (Fig 3 left bottom; orange curve)"

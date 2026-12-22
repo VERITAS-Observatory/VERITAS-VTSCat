@@ -18,4 +18,4 @@ spec:
           index: {val: 3.81}
           e_min: {val: 0.13, unit: TeV}
   erange: {min: 0.130, max: 0.63, unit: TeV}
-  mjd: {max: 57813, min: 57727}
+  mjd: {max: 57843, min: 57813}

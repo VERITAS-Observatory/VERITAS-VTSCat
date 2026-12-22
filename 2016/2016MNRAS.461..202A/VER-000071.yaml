@@ -11,8 +11,8 @@ data:
   alpha: 0.0909
 
 pos:
-  ra: {val: 14h43m15s, err: 0h0m1s, err_sys: 25s}
-  dec: {val: +12d00m11s, err: 1s, err_sys: 25s}
+  ra: {val: 14h43m15s, err: 0d1m0s, err_sys: 25s}
+  dec: {val: +12d00m11s, err: 0d1m0s, err_sys: 25s}
 
 spec:
   model:
