@@ -11,8 +11,8 @@ data:
   alpha: 0.16667
 
 pos:
-  ra: {val: 20h06m25.4s, err: 29.21s }
-  dec: {val: 08d54m50.3s, err: 2.0s }
+  ra: {val: 08h54m50.3s, err: 0h0m2.0s }
+  dec: {val: 20d06m25.4s, err: 29.2s }
 
 flux:
   flux: {val: 1.04, err: 0.10, scale: 1e-11, unit: cm-2 s-1}

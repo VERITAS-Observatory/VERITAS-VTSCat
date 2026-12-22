@@ -8,8 +8,8 @@ description: "Fall 2017 (average)"
 data:
   livetime: 99.6h
 pos:
-  ra: {val: 20h32m7s, err: 00h00m2.0s}
-  dec: {val: 41d28m04s, err: 20s}
+  ra: {val: 20h32m10s, err: 00h00m2.0s, err_sys: 00h00m2.0s}
+  dec: {val: 41d27m34s, err: 16s, err_sys: 26s}
 
 morph:
   type: point
