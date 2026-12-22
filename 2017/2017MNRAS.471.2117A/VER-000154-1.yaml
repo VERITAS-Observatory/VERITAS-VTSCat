@@ -11,7 +11,7 @@ data:
 # spectral fit - 2007-2008
 spec:
   erange: {min: 0.2, max: 12.5, unit: TeV}
-  mjd: {max: 54377.17, min: 54476.17}
+  mjd: {max: 54476.17, min: 54377.17}
   model:
     type: pl
     parameters:
