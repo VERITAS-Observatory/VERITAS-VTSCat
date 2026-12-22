@@ -1,7 +1,7 @@
 ---
 reference_id: 2015ApJ...799....7A
 source_id: [82]
-telescope: [veritas]
+telescope: [veritas, lat]
 
 datasets:
   - VER-000082-1.yaml
@@ -10,9 +10,9 @@ datasets:
   - VER-000082-4.yaml
   - VER-000082-sed-1.ecsv
   - VER-000082-lc-1.ecsv
-  - VER-000082-lc-2.ecsv
-  - VER-000082-lc-3.ecsv
-  - VER-000082-lc-4.ecsv
+  - LAT-000082-lc-2.ecsv
+  - LAT-000082-lc-3.ecsv
+  - LAT-000082-lc-4.ecsv
 
 data_entry:
   status: complete
