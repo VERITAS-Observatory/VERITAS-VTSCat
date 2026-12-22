@@ -5,9 +5,9 @@
 # - {name: time_min, unit: MJD, datatype: float64}
 # - {name: time_max, unit: MJD, datatype: float64}
 # - {name: significance, datatype: float32}
-# - {name: flux, unit: 1.e-12 cm-2 s-1, datatype: float64}
-# - {name: flux_err, unit: 1.e-12 cm-2 s-1, datatype: float64}
-# - {name: flux_ul, unit: 1.e-12 cm-2 s-1, datatype: float64}
+# - {name: flux, unit: cm-2 s-1, datatype: float64}
+# - {name: flux_err, unit: cm-2 s-1, datatype: float64}
+# - {name: flux_ul, unit: cm-2 s-1, datatype: float64}
 # meta: !!omap
 # - data_type: lc
 # - source_id: 168

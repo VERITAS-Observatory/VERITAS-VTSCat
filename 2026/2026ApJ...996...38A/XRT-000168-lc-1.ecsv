@@ -6,9 +6,9 @@
 # - {name: time, unit: MJD, datatype: float64}
 # - {name: time_errp, unit: MJD, datatype: float64}
 # - {name: time_errn, unit: MJD, datatype: float64}
-# - {name: flux, unit: 1.e-13 erg cm-2 s-1, datatype: float64}
-# - {name: flux_errp, unit: 1.e-13 erg cm-2 s-1, datatype: float64}
-# - {name: flux_errn, unit: 1.e-13 erg cm-2 s-1, datatype: float64}
+# - {name: flux, unit: erg cm-2 s-1, datatype: float64}
+# - {name: flux_errp, unit: erg cm-2 s-1, datatype: float64}
+# - {name: flux_errn, unit: erg cm-2 s-1, datatype: float64}
 # meta: !!omap
 # - data_type: lc
 # - source_id: 168
